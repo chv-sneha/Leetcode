@@ -2,3 +2,9 @@
 
 Click any question to revise it directly on LeetCode.
 
+1. [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/description/)
+2. [Search in a String](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/)
+3. [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
+
+
+
