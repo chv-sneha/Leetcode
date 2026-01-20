@@ -8,3 +8,7 @@ Click any question to revise it directly on LeetCode.
 
 
 
+1. [Sqrt(x)](https://leetcode.com/problems/sqrtx/)
+
+
+
