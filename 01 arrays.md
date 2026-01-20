@@ -19,8 +19,6 @@
 15. [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/)
 16. [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/)
 17. [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/description/)
-18. [Search in a String](https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/)
-19. [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
 
 
 
