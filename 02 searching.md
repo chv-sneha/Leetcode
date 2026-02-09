@@ -10,6 +10,8 @@ Click any question to revise it directly on LeetCode.
 LeetCode :
 
 1. [Sqrt(x)](https://leetcode.com/problems/sqrtx/)
+2. [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
+3. 
 
 
 
