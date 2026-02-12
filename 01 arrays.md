@@ -17,9 +17,10 @@
 13. [Flipping an Image](https://leetcode.com/problems/flipping-an-image/)
 14. [Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/)
 15. [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/)
-16. [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/description/)
-17. [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/description/)
-18. [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/description/)
+16. [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/description/)
+17. []()
+18. []()
+19. [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/description/)
 
 
 
