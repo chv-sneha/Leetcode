@@ -23,4 +23,5 @@
 19. [Maximum Population Year](https://leetcode.com/problems/maximum-population-year/description/)
 20. [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/description/)
 21. [Two Sum](https://leetcode.com/problems/two-sum/description/)
+22. [Find N Unique Integers Sum up to Zero](https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/description/)
 
