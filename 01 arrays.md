@@ -27,5 +27,5 @@
 23. [Lucky Numbers in a Matrix](https://leetcode.com/problems/lucky-numbers-in-a-matrix/description/)
 24. [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/description/)
 25. [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/description/)
-26. []()
+26. [Plus One](https://leetcode.com/problems/plus-one/description/)
 
