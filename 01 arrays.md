@@ -28,4 +28,5 @@
 24. [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/description/)
 25. [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/description/)
 26. [Plus One](https://leetcode.com/problems/plus-one/description/)
+27. [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/)
 
