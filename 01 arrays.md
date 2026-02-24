@@ -33,4 +33,5 @@
     
 # Medium
 1. [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/description/)
+2. [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/description/)
 
