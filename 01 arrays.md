@@ -40,4 +40,5 @@
 6. [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/description/)
 7. [Jump Game](https://leetcode.com/problems/jump-game/description/)
 8. [Rotate Array](https://leetcode.com/problems/rotate-array/description/)
+9. [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/description/)
 
