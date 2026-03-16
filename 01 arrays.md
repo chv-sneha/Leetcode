@@ -34,7 +34,7 @@
 # Medium
 1. [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/description/)
 2. [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/description/)
-3. m
+3. [Spiral Matrix III](https://leetcode.com/problems/spiral-matrix-iii/description/)
 4. m
 5. m
 6. [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/description/)
