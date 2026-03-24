@@ -43,3 +43,9 @@
 9. [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/description/)
 10. [House Robber](https://leetcode.com/problems/house-robber/description/)
 
+
+
+# New section : Practice Session
+1. [Majority Element](https://leetcode.com/problems/majority-element/description/)
+
+
